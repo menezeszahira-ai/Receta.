@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title></title>
+    <link rel="stylesheet" href="./css/estilos.css">
+  </head>
+  <body>
+    <h1>Tostadas de palta y huevo</h1>
+    <h2 class="azul">Ingredietes</h2>
+    <ul>
+      <li>Rodajas de pan</li>
+      <li>Palta madura</li>
+      <li>Huevo duro o a la plancheta</li>
+      <li>Condimentos al gusto</li>
+      </ul>
+      <br>
+      <h2 class="amarillo">Preparacion</h2>
+      <ol>
+        <li>Tostar el pan hasta que quede dorado</li>
+        <li>Pisar la palta en un bowl con los condimentos</li>
+        <li>Untar la mezcla de palta sobre las tostadas</li>
+        <li>Colocar el huevo cortado en rodajas por encima y servir</li>
+      </ol>
+      <br>
+      <img src="https://cdn3.myrealfood.app/recipes%2FIkeQi3CSDn60cHoSgHxA%2Fmain.jpg?alt=media&token=a0577638-99b4-4676-9546-bd6fffb3ea5e" alt="Imagen no disponible">
+      <audio controls src="./sonidos/mario">
+      </audio>
+<br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2QOCSHoiLj0?si=G-HGhYKrIicceA25" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<br>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.301879405156!2d-35.49171232524358!3d-6.854373093144011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7adb79f14e587a7%3A0x93116c501fc2b9ed!2sAustr%C3%A1lia%20Cafeteria%20Bistr%C3%B4%20Fit!5e0!3m2!1ses!2sar!4v1790989102169!5m2!1ses!2sar" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</html>

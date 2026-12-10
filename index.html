@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Picnic Denise | Tostadas de palta y huevo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Satisfy&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="./css/estilos.css">
+
+  <!-- JavaScript -->
+  <script src="./js/scrip.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo-titulo">
+      <img src="./imagenes/logo.jpeg" alt="Logo Picnic Denise">
+      <h1>Picnic Denise</h1>
+    </div>
+
+    <nav class="menu">
+      <a href="#inicio">Inicio</a>
+      <a href="#historia">Historia</a>
+      <a href="#ingredientes">Ingredientes</a>
+      <a href="#preparacion">Preparación</a>
+      <a href="contactos.html" target="_blank">Contacto</a>
+    </nav>
+
+    <div class="header-botones">
+      <button type="button" class="boton-bienvenida" onclick="bienvenida()">
+        ¡Bienvenido!
+      </button>
+
+      <button id="botonInclusivo" type="button" class="boton-bienvenida" onclick="cambiarModo()">
+        Activar modo inclusivo
+      </button>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- PORTADA -->
+    <section class="portada" id="inicio">
+
+      <div class="portada-texto">
+        <p class="subtitulo">DESAYUNO · MERIENDA · PICNIC</p>
+
+        <h2 class="satisfy-regular">Tostadas de palta y huevo</h2>
+
+        <p>
+          Una receta práctica, sabrosa y fresca para compartir
+          en casa o llevar al aire libre.
+        </p>
+
+        <a href="#ingredientes" class="boton">
+          Descubrí la receta →
+        </a>
+      </div>
+
+      <div class="portada-imagen">
+        <img
+          src="https://cdn3.myrealfood.app/recipes%2FIkeQi3CSDn60cHoSgHxA%2Fmain.jpg?alt=media&token=a0577638-99b4-4676-9546-bd6fffb3ea5e"
+          alt="Tostadas de palta y huevo">
+      </div>
+
+    </section>
+
+
+    <!-- HISTORIA E INGREDIENTES -->
+    <section class="presentacion">
+
+      <article class="historia" id="historia">
+
+        <img src="./imagenes/logo.jpeg" alt="Picnic Denise">
+
+        <div>
+          <p class="subtitulo">NUESTRA PROPUESTA</p>
+
+          <h2>¿Por qué elegir tostadas de palta y huevo?</h2>
+
+          <p>
+            Las tostadas de palta y huevo combinan pan dorado,
+            palta cremosa y huevo en una preparación rápida que
+            funciona tanto para un desayuno tranquilo como para
+            una merienda al aire libre.
+          </p>
+
+          <p>
+            En Picnic Denise apostamos por recetas simples,
+            con ingredientes reales y fáciles de adaptar al
+            gusto de cada uno, sumando condimentos o el punto
+            del huevo que más te guste.
+          </p>
+
+          <p>
+            Es una opción versátil para cualquier día de la
+            semana, ideal para acompañar con café, mate o jugo.
+          </p>
+        </div>
+
+      </article>
+
+
+      <!-- INGREDIENTES -->
+      <article class="ingredientes" id="ingredientes">
+
+        <p class="subtitulo">LO QUE VAS A NECESITAR</p>
+
+        <h2 class="azul">Ingredientes</h2>
+
+        <ul>
+          <li>Rodajas de pan</li>
+          <li>Palta madura</li>
+          <li>Huevo duro o a la plancheta</li>
+          <li>Condimentos al gusto</li>
+        </ul>
+
+      </article>
+
+    </section>
+
+
+    <!-- PREPARACIÓN -->
+    <section class="preparacion" id="preparacion">
+
+      <p class="subtitulo">MANOS A LA OBRA</p>
+
+      <h2 class="amarillo">Preparación</h2>
+
+      <p class="descripcion">
+        Paso a paso para preparar unas tostadas de palta y huevo bien ricas.
+      </p>
+
+      <div class="pasos">
+
+        <article class="paso">
+          <span>01</span>
+          <div class="paso-icono">🍞</div>
+          <h3>Tostar el pan</h3>
+          <p>Tostar el pan hasta que quede dorado.</p>
+        </article>
+
+        <article class="paso">
+          <span>02</span>
+          <div class="paso-icono">🥑</div>
+          <h3>Preparar la palta</h3>
+          <p>Pisar la palta en un bowl con los condimentos.</p>
+        </article>
+
+        <article class="paso">
+          <span>03</span>
+          <div class="paso-icono">🥣</div>
+          <h3>Untar las tostadas</h3>
+          <p>Untar la mezcla de palta sobre las tostadas.</p>
+        </article>
+
+        <article class="paso">
+          <span>04</span>
+          <div class="paso-icono">🍳</div>
+          <h3>Sumar el huevo</h3>
+          <p>Colocar el huevo cortado en rodajas por encima y servir.</p>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- RESULTADO Y VIDEO -->
+    <section class="experiencia">
+
+      <article class="disfrutar">
+
+        <img
+          src="https://cdn3.myrealfood.app/recipes%2FIkeQi3CSDn60cHoSgHxA%2Fmain.jpg?alt=media&token=a0577638-99b4-4676-9546-bd6fffb3ea5e"
+          alt="Tostadas de palta y huevo listas para disfrutar">
+
+        <div>
+          <p class="subtitulo">EL RESULTADO FINAL</p>
+          <h2>¡A disfrutar!</h2>
+          <p>Unas tostadas caseras, frescas y llenas de sabor.</p>
+        </div>
+
+      </article>
+
+
+      <article class="video">
+
+        <h2>Video de la receta</h2>
+
+        <div class="video-contenedor">
+          <iframe
+            src="https://www.youtube.com/embed/2QOCSHoiLj0?si=G-HGhYKrIicceA25"
+            title="Video de la receta"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+      </article>
+
+    </section>
+
+
+    <!-- MÚSICA Y UBICACIÓN -->
+    <section class="contenido-extra">
+
+      <article class="musica">
+
+        <div class="paso-icono">🎵</div>
+
+        <h2>Escuchá música mientras cocinás</h2>
+
+        <p>Un toque de sonido para acompañar tu receta.</p>
+
+        <audio controls src="./sonidos/mario.mp3"></audio>
+
+      </article>
+
+
+      <article class="origen">
+
+        <div>
+          <p class="subtitulo">UN LUGAR PARA DISFRUTAR</p>
+
+          <h2>Dónde disfrutar un buen desayuno</h2>
+
+          <p>Te dejamos esta ubicación recomendada en el mapa:</p>
+
+          <div class="mapa">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.301879405156!2d-35.49171232524358!3d-6.854373093144011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7adb79f14e587a7%3A0x93116c501fc2b9ed!2sAustr%C3%A1lia%20Cafeteria%20Bistr%C3%B4%20Fit!5e0!3m2!1ses!2sar!4v1790989102169!5m2!1ses!2sar"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+          </div>
+
+        </div>
+
+      </article>
+
+    </section>
+
+
+    <!-- TARJETAS -->
+    <section class="recetas-similares">
+
+      <p class="subtitulo">SEGUÍ DESCUBRIENDO</p>
+
+      <h2>Más tostadas para probar</h2>
+
+      <p class="descripcion">
+        Nuevas combinaciones para tus desayunos y meriendas.
+      </p>
+
+      <div class="recetas-grid">
+
+        <!-- MEXICANA -->
+        <article class="card">
+
+          <img src="./imagenes/mexico.png" class="card-img-top" alt="Tostada mexicana">
+
+          <div class="card-body">
+            <h4 class="card-title">Tostada Mexicana</h4>
+
+            <p class="card-text">
+              Conocé estas tortillas de maíz bien crujientes,
+              cargadas con ingredientes frescos y salados.
+            </p>
+
+            <a href="https://www.directoalpaladar.com/recetas-vegetarianas/tostadas-mexicanas-de-tofu-picante-receta-vegana-para-conquistar-a-carnivoros" target="_blank" rel="noopener noreferrer">
+              Conocer receta →
+            </a>
+          </div>
+
+        </article>
+
+
+        <!-- FRANCESA -->
+        <article class="card">
+
+          <img src="./imagenes/francesa.png" class="card-img-top" alt="Tostada francesa">
+
+          <div class="card-body">
+            <h4 class="card-title">Tostada Francesa</h4>
+
+            <p class="card-text">
+              Descubrí estas rebanadas de pan empapadas en huevo,
+              leche y canela, doradas a la sartén y cremosas por dentro.
+            </p>
+
+            <a href="https://www.directoalpaladar.com/recetas-tradicionales/french-toasts-tostadas-francesas-desayuno-navideno" target="_blank" rel="noopener noreferrer">
+              Conocer receta →
+            </a>
+          </div>
+
+        </article>
+
+
+        <!-- HAWAI -->
+        <article class="card">
+
+          <img src="./imagenes/hawai.png" class="card-img-top" alt="Tostada Hawai">
+
+          <div class="card-body">
+            <h4 class="card-title">Tostada Hawai</h4>
+
+            <p class="card-text">
+              Descubrí esta tostada clásica de pan con jamón,
+              piña y queso gratinado, rápida y nostálgica.
+            </p>
+
+            <a href="https://www.directoalpaladar.com/recetas-de-panes/tostada-hawai-cocina-viejuna-y-nostalgica-alemana-receta-de-mi-padre-para-una-cena-rapida" target="_blank" rel="noopener noreferrer">
+              Conocer receta →
+            </a>
+          </div>
+
+        </article>
+
+
+        <!-- ITALIANA -->
+        <article class="card">
+
+          <img src="./imagenes/italiana.png" class="card-img-top" alt="Tostada italiana">
+
+          <div class="card-body">
+            <h4 class="card-title">Tostada Italiana</h4>
+
+            <p class="card-text">
+              Probá estas tostadas de pan integral de centeno
+              con mozzarella, tomate seco y pesto, listas en minutos.
+            </p>
+
+            <a href="https://www.myrealfood.app/es/recipe/XNby1oQlAqgrsMSYVQYv" target="_blank" rel="noopener noreferrer">
+              Conocer receta →
+            </a>
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer id="contacto">
+
+    <div class="footer-logo">
+
+      <h2>Picnic Denise</h2>
+
+      <span class="footer-decoracion">✦ — ✦</span>
+
+      <p>Recetas simples y sabrosas para compartir.</p>
+
+    </div>
+
+
+    <div class="footer-redes">
+
+      <h3>Seguinos</h3>
+
+      <div>
+
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <img src="./imagenes/instagram.png" alt="Instagram">
+        </a>
+
+        <a href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <img src="./imagenes/whatsapp.jfif" alt="WhatsApp">
+        </a>
+
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <img src="./imagenes/facebook.jfif" alt="Facebook">
+        </a>
+
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+          <img src="./imagenes/youtube.jfif" alt="YouTube">
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <div class="footer-info">
+      <p>Desarrollado por</p>
+      <h3>Zahira Denise Menezes</h3>
+    </div>
+
+
+    <div class="footer-final">
+      <p>¡A DISFRUTAR!</p>
+    </div>
+
+  </footer>
+
+</body>
+</html>
